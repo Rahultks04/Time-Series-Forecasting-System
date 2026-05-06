@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# Mac
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model Files
+*.h5
+
+# Large Trained Models (optional)
+# *.pkl
+
+# Environment Variables
+.env
